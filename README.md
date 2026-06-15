@@ -19,4 +19,4 @@ The model correctly labeled about 96% of the test cells it had never seen during
 
 ## Notes
 
-This dataset came already normalized and pre-filtered, which makes the task easier than raw data would be. The result shows the full pipeline runs end to end, from loading data through to a graded prediction.
+This dataset came already normalized and pre-filtered, which makes the task easier than raw data would be. The result shows the full pipeline runs end to end.
